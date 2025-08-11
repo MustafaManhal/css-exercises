@@ -5,8 +5,11 @@ body {
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+<<<<<<< HEAD
   display: flex;
   flex-direction: column;
+=======
+>>>>>>> upstream/main
 }
 
 img {
@@ -18,7 +21,10 @@ button {
   border: none;
   border-radius: 8px;
   background: #eee;
+<<<<<<< HEAD
   padding: 8px 16px;
+=======
+>>>>>>> upstream/main
 }
 
 input {
@@ -26,6 +32,7 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+<<<<<<< HEAD
   margin: 16px 0;
 }
 
@@ -62,3 +69,6 @@ a {
   justify-content: center;
   flex: 1;
 }
+=======
+}
+>>>>>>> upstream/main
